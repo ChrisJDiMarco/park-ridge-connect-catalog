@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T04:48:00.638879+00:00",
+  "generatedAt": "2026-12-16T19:57:14.506955+00:00",
   "places": [
     {
       "address": "146 Kinderkamack Road, Park Ridge, NJ 07656",
@@ -1512,14 +1512,14 @@
   "preservedFromFallback": {
     "failedFragments": [
       "parks-and-recreation",
-      "schools-and-library",
-      "shops-and-services"
+      "shops-and-services",
+      "tourism"
     ],
-    "placeCount": 30
+    "placeCount": 26
   },
   "retrievedFrom": [
     "food-and-nightlife: https://maps.mail.ru/osm/tools/overpass/api/interpreter",
-    "tourism: https://maps.mail.ru/osm/tools/overpass/api/interpreter"
+    "schools-and-library: https://overpass.kumi.systems/api/interpreter"
   ],
   "source": {
     "id": "openstreetmap",
@@ -1528,14 +1528,14 @@
     "url": "https://www.openstreetmap.org/copyright"
   },
   "supplementalPlaces": {
-    "addedPlaceCount": 2,
+    "addedPlaceCount": 0,
     "source": "curated Park Ridge seed catalog",
-    "updatedPlaceCount": 11
+    "updatedPlaceCount": 13
   },
   "warnings": [
-    "shops-and-services: https://overpass-api.de/api/interpreter: The read operation timed out | https://overpass.kumi.systems/api/interpreter: Expecting value: line 1 column 1 (char 0) | https://maps.mail.ru/osm/tools/overpass/api/interpreter: The read operation timed out",
-    "schools-and-library: https://overpass-api.de/api/interpreter: HTTP Error 502: Bad Gateway | https://overpass.kumi.systems/api/interpreter: Expecting value: line 1 column 1 (char 0) | https://maps.mail.ru/osm/tools/overpass/api/interpreter: HTTP Error 504: Gateway Time-out",
-    "parks-and-recreation: https://overpass-api.de/api/interpreter: The read operation timed out | https://overpass.kumi.systems/api/interpreter: Expecting value: line 1 column 1 (char 0) | https://maps.mail.ru/osm/tools/overpass/api/interpreter: HTTP Error 504: Gateway Time-out",
-    "Preserved 30 last-good places for failed fragments: parks-and-recreation, schools-and-library, shops-and-services"
+    "shops-and-services: https://overpass-api.de/api/interpreter: HTTP Error 502: Bad Gateway | https://overpass.kumi.systems/api/interpreter: Expecting value: line 1 column 1 (char 0) | https://maps.mail.ru/osm/tools/overpass/api/interpreter: HTTP Error 504: Gateway Time-out",
+    "parks-and-recreation: https://overpass-api.de/api/interpreter: HTTP Error 502: Bad Gateway | https://overpass.kumi.systems/api/interpreter: Expecting value: line 1 column 1 (char 0) | https://maps.mail.ru/osm/tools/overpass/api/interpreter: HTTP Error 504: Gateway Time-out",
+    "tourism: https://overpass-api.de/api/interpreter: HTTP Error 502: Bad Gateway | https://overpass.kumi.systems/api/interpreter: Expecting value: line 1 column 1 (char 0) | https://maps.mail.ru/osm/tools/overpass/api/interpreter: The read operation timed out",
+    "Preserved 26 last-good places for failed fragments: parks-and-recreation, shops-and-services, tourism"
   ]
 }
