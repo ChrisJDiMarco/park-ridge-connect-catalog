@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T17:15:15.351328+00:00",
+  "generatedAt": "2026-12-26T16:28:13.504355+00:00",
   "places": [
     {
       "address": "146 Kinderkamack Road, Park Ridge, NJ 07656",
@@ -142,6 +142,32 @@
       "summary": "Bakery listing from the community-maintained OpenStreetMap directory. Confirm current hours and details with the place before going.",
       "tags": [
         "bakery",
+        "food"
+      ],
+      "website": null
+    },
+    {
+      "address": "Park Ridge, NJ",
+      "category": "Food",
+      "highlights": [
+        "Convenience",
+        "OpenStreetMap listing",
+        "Address available"
+      ],
+      "id": "osm-way-1568379211",
+      "imageURL": null,
+      "name": "APlus",
+      "phone": null,
+      "source": {
+        "id": "openstreetmap",
+        "summary": "Community-maintained place data licensed under the Open Database License.",
+        "title": "OpenStreetMap",
+        "url": "https://www.openstreetmap.org/copyright"
+      },
+      "subcategory": "Convenience",
+      "summary": "Convenience listing from the community-maintained OpenStreetMap directory. Confirm current hours and details with the place before going.",
+      "tags": [
+        "convenience",
         "food"
       ],
       "website": null
